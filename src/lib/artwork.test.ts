@@ -9,6 +9,7 @@ describe('getByCategory', () => {
 
   it('returns only items with category clothing', () => {
     const results = getByCategory('clothing')
+    expect(results.length).toBeGreaterThan(0)
     expect(results.every(item => item.category === 'clothing')).toBe(true)
   })
 })
