@@ -1,0 +1,42 @@
+[
+  {
+    "id": "painting-001",
+    "title": "Untitled No. 1",
+    "category": "painting",
+    "image": "/images/painting-001.jpg",
+    "description": "Acrylic on canvas, 60×80cm",
+    "available": true
+  },
+  {
+    "id": "painting-002",
+    "title": "Untitled No. 2",
+    "category": "painting",
+    "image": "/images/painting-002.jpg",
+    "description": "Oil on canvas, 40×60cm",
+    "available": true
+  },
+  {
+    "id": "painting-003",
+    "title": "Untitled No. 3",
+    "category": "painting",
+    "image": "/images/painting-003.jpg",
+    "description": "Mixed media on board, 30×30cm",
+    "available": false
+  },
+  {
+    "id": "clothing-001",
+    "title": "Classic Tee — Design I",
+    "category": "clothing",
+    "image": "/images/clothing-001.jpg",
+    "description": "100% cotton unisex tee, sizes XS–XL",
+    "available": true
+  },
+  {
+    "id": "clothing-002",
+    "title": "Hoodie — Design I",
+    "category": "clothing",
+    "image": "/images/clothing-002.jpg",
+    "description": "Heavyweight hoodie, sizes S–XXL",
+    "available": true
+  }
+]
