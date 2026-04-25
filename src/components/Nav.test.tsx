@@ -17,10 +17,10 @@ describe('Nav', () => {
 
   it('renders all navigation links', () => {
     render(<Nav />)
-    expect(screen.getByRole('link', { name: /paintings/i })).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /clothing/i })).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /about/i })).toBeInTheDocument()
-    expect(screen.getByRole('link', { name: /contact/i })).toBeInTheDocument()
+    expect(screen.getAllByRole('link', { name: /paintings/i })).toHaveLength(1)
+    expect(screen.getAllByRole('link', { name: /clothing/i })).toHaveLength(1)
+    expect(screen.getAllByRole('link', { name: /about/i })).toHaveLength(1)
+    expect(screen.getAllByRole('link', { name: /contact/i })).toHaveLength(1)
   })
 
   it('mobile menu button toggles aria-label', () => {
