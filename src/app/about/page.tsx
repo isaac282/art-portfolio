@@ -8,7 +8,7 @@ export default function AboutPage() {
       <h1 className="font-serif text-4xl md:text-5xl mb-12">{siteConfig.name}</h1>
 
       {/* Artist photo placeholder — replace div with <Image> once you have a photo */}
-      <div className="w-full aspect-[4/5] bg-foreground/8 mb-12 flex items-center justify-center text-foreground/25 text-xs tracking-widest uppercase">
+      <div className="w-full aspect-[4/5] bg-foreground/10 mb-12 flex items-center justify-center text-foreground/25 text-xs tracking-widest uppercase">
         Artist Photo
       </div>
 

@@ -4,10 +4,11 @@ import type { ArtworkItem } from '@/types/artwork'
 
 export default function ArtworkCard({ item }: { item: ArtworkItem }) {
   const href = item.category === 'clothing' ? `/clothing/${item.id}` : `/paintings/${item.id}`
+  const aspectRatio = item.category === 'clothing' ? '1/1' : '3/4'
 
   return (
     <Link href={href} className="group block break-inside-avoid mb-6">
-      <div className="relative overflow-hidden bg-foreground/5" style={{ aspectRatio: '3/4' }}>
+      <div className="relative overflow-hidden bg-foreground/5" style={{ aspectRatio }}>
         <Image
           src={item.image}
           alt={item.title}
