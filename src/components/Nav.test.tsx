@@ -1,9 +1,13 @@
 import { render, screen, fireEvent } from '@testing-library/react'
 import Nav from './Nav'
 
-jest.mock('next/link', () => ({ children, href }: { children: React.ReactNode; href: string }) => (
-  <a href={href}>{children}</a>
-))
+jest.mock('next/link', () => {
+  const MockLink = ({ children, href }: { children: React.ReactNode; href: string }) => (
+    <a href={href}>{children}</a>
+  )
+  MockLink.displayName = 'MockLink'
+  return MockLink
+})
 
 jest.mock('@/config/site', () => ({
   siteConfig: { name: 'Test Artist', instagram: '', email: '', emailSubject: '', tagline: '' },
